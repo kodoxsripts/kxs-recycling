@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>KXS Recycling</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous">
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"></noscript>
+</head>
+<body>
+    <div id="kxsRecycling" style="display:none;">
+        <div class="kxs-recycling">
+            <div class="kxs-header">
+                <div class="header-title">Recycling Vendor</div>
+            </div>
+
+            <div class="kxs-body">
+                <div class="kxs-sidebar">
+                    <div class="kxs-shop-info">
+                        <i class="fa-solid fa-recycle" style="font-size: 24px; color: var(--accent);"></i>
+                        <div class="shop-details">
+                            <p>RECYCLING</p>
+                            <p>TRADE CENTER</p>
+                        </div>
+                    </div>
+                    <ul>
+                        <li id="Sidebar.trade" class="active">
+                            <i class="fa-solid fa-arrows-rotate"></i>
+                            <span>Trade Items</span>
+                        </li>
+                        <li id="closeMenuButton">
+                            <i class="fa-solid fa-arrow-right-from-bracket"></i>
+                            <span>Exit</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="kxs-main">
+                    <div class="kxs-cards" id="itemList"></div>
+                </div>
+            </div>
+
+            <div class="kxs-footer">
+                TRADE RECYCLE BOXES FOR MATERIALS
+            </div>
+        </div>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
